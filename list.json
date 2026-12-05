@@ -1,0 +1,141 @@
+{
+  "name": "荣耀智慧屏·全功能TV导航",
+  "version": "2026.12.05",
+  "notice": "方向键选分类与项目 · 点击接口自动复制并支持手机端一键复制 · 手机访问电视 IP:8899 更新列表",
+  "categories": [
+    {
+      "name": "影视壳子(装壳)",
+      "items": [
+        {
+          "title": "FongMi 影视 (TV版 · 32位推荐)",
+          "desc": "开源最强 TVBox 壳子 · 完美兼容饭太硬/肥猫/哈基米等所有加密与Jar接口",
+          "type": "apk",
+          "url": "https://gh-proxy.com/https://github.com/FongMi/Release/raw/fongmi/apk/release/leanback-armeabi_v7a.apk"
+        },
+        {
+          "title": "FongMi 影视 (TV版 · 64位)",
+          "desc": "64位系统适用 · 若32位无法安装可尝试此版本",
+          "type": "apk",
+          "url": "https://gh-proxy.com/https://github.com/FongMi/Release/raw/fongmi/apk/release/leanback-arm64_v8a.apk"
+        },
+        {
+          "title": "SmartTube (无广告 YouTube TV)",
+          "desc": "开源大屏 YouTube · 可配合代理填 127.0.0.1:7890 流畅看 4K",
+          "type": "apk",
+          "url": "https://gh-proxy.com/https://github.com/yuliskov/SmartTube/releases/latest/download/SmartTube_stable.apk"
+        },
+        {
+          "title": "Kodi 21 (全能影音中心 · 32位)",
+          "desc": "支持本地 NAS/SMB/WebDAV 与 DLNA 投屏接收",
+          "type": "apk",
+          "url": "https://mirrors.kodi.tv/releases/android/arm/kodi-21.1-Omega-armeabi-v7a.apk"
+        }
+      ]
+    },
+    {
+      "name": "TVBox 接口库",
+      "items": [
+        {
+          "title": "🟢 饭太硬接口",
+          "desc": "点击自动复制到电视剪贴板 · 填入 FongMi/影视仓 配置地址即可",
+          "type": "interface",
+          "url": "http://www.饭太硬.net/tv"
+        },
+        {
+          "title": "🟢 肥猫接口",
+          "desc": "热门综合影视接口 · 点击复制",
+          "type": "interface",
+          "url": "http://肥猫.net"
+        },
+        {
+          "title": "🟢 摸鱼儿接口",
+          "desc": "稳定维护综合源 · 点击复制",
+          "type": "interface",
+          "url": "http://我不是.摸鱼儿.top"
+        },
+        {
+          "title": "🟢 王二小放牛娃接口",
+          "desc": "经典影视接口 · 点击复制",
+          "type": "interface",
+          "url": "http://tvbox.王二小放牛娃.top"
+        },
+        {
+          "title": "🟢 王二小放牛娃新接口",
+          "desc": "备用高速线路 · 点击复制",
+          "type": "interface",
+          "url": "https://9280.kstore.vip/newwex.json"
+        },
+        {
+          "title": "🟢 哈基米接口 (图片隐写)",
+          "desc": "需配合 FongMi/影视仓 使用 · 点击复制",
+          "type": "interface",
+          "url": "https://17264.kstore.space/哈基米.png"
+        },
+        {
+          "title": "🟢 动漫城接口",
+          "desc": "专注动漫番剧资源 · 点击复制",
+          "type": "interface",
+          "url": "https://www.yingm.cc/dm/dm.json"
+        },
+        {
+          "title": "🟢 俊佬接口",
+          "desc": "老牌精选聚合源 · 点击复制",
+          "type": "interface",
+          "url": "http://home.jundie.top:81/top98.json"
+        },
+        {
+          "title": "🟢 道长接口 (drpy)",
+          "desc": "JS 爬虫合集源 · 点击复制",
+          "type": "interface",
+          "url": "https://cdn.gitmirror.com/bb/xduo/libs/master/index.json"
+        },
+        {
+          "title": "🟢 南风接口",
+          "desc": "GitHub 托管综合接口 · 点击复制",
+          "type": "interface",
+          "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json"
+        }
+      ]
+    },
+    {
+      "name": "直播频道",
+      "items": [
+        {
+          "title": "测试直播流 (HLS 1080P)",
+          "desc": "内置 ExoPlayer 直接全屏播放",
+          "type": "stream",
+          "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+        },
+        {
+          "title": "4K 演示测试流 (Tears of Steel)",
+          "desc": "测试智慧屏硬解能力与带宽",
+          "type": "stream",
+          "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+        },
+        {
+          "title": "iptv-org 中国公开频道 (M3U)",
+          "desc": "可在手机配源网页填入此地址直接导入全部频道",
+          "type": "interface",
+          "url": "https://iptv-org.github.io/iptv/countries/cn.m3u"
+        }
+      ]
+    },
+    {
+      "name": "K歌与工具",
+      "items": [
+        {
+          "title": "youhunwl/TVAPP 开源导航库",
+          "desc": "参考源：包含更多 K歌、直播、健身、游戏 TV 软件索引",
+          "type": "interface",
+          "url": "https://github.com/youhunwl/TVAPP"
+        },
+        {
+          "title": "自定义 APK 扩展示例",
+          "desc": "在 GitHub 的 list.json 中添加 type: apk 和下载直链即可一键装机",
+          "type": "interface",
+          "url": "https://raw.githubusercontent.com/你的用户名/仓库名/main/list.json"
+        }
+      ]
+    }
+  ]
+}
