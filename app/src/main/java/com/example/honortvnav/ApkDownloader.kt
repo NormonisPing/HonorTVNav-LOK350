@@ -20,11 +20,25 @@ object ApkDownloader {
     ) {
         Thread {
             try {
-                onProgress("正在连接下载: $fileName ...")
                 val apkDir = File(context.cacheDir, "apks").apply { if (!exists()) mkdirs() }
                 val safeName = fileName.replace(Regex("[^a-zA-Z0-9._-]"), "_") + ".apk"
                 val outFile = File(apkDir, safeName)
 
+                // 新增：支持直接释放 APK 内置的离线安装包
+                if (urlStr.startsWith("asset://")) {
+                    val assetName = urlStr.removePrefix("asset://")
+                    onProgress("正在释放内置安装包: $fileName ...")
+                    context.assets.open(assetName).use { input ->
+                        outFile.outputStream().use { output ->
+                            input.copyTo(output)
+                        }
+                    }
+                    onProgress("释放完成，正在调起安装器...")
+                    installApk(context, outFile)
+                    return@Thread
+                }
+
+                onProgress("正在连接下载: $fileName ...")
                 val conn = (URL(urlStr).openConnection() as HttpURLConnection).apply {
                     instanceFollowRedirects = true
                     connectTimeout = 15000
@@ -57,7 +71,7 @@ object ApkDownloader {
                 onProgress("下载完成，正在调起安装器...")
                 installApk(context, outFile)
             } catch (t: Throwable) {
-                onError("下载失败: ${t.message}")
+                onError("处理失败: ${t.message}")
             }
         }.start()
     }
