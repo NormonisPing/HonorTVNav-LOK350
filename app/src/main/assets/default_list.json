@@ -7,10 +7,10 @@
       "name": "影视壳子(装壳)",
       "items": [
         {
-          "title": "FongMi 影视 (TV版 · 32位推荐)",
-          "desc": "开源最强 TVBox 壳子 · 完美兼容饭太硬/肥猫/哈基米等所有加密与Jar接口",
+          "title": "FongMi 影视 (TV版 · 内置离线秒装)",
+          "desc": "已预置在安装包内 · 点击无需等待直接安装",
           "type": "apk",
-          "url": "https://gh-proxy.com/https://github.com/FongMi/Release/raw/fongmi/apk/release/leanback-armeabi_v7a.apk"
+          "url": "asset://fongmi_tv.apk"
         },
         {
           "title": "FongMi 影视 (TV版 · 64位)",
